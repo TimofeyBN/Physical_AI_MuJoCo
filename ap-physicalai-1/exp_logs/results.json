@@ -1,0 +1,114 @@
+{
+  "baseline": {
+    "train": {
+      "reward_overrides": {},
+      "learning_rate": "0.001",
+      "num_envs": 64,
+      "max_iters": 1001,
+      "mean_reward_final": 487.57,
+      "mean_ep_len_final": 148.84,
+      "iter_time_s": 1.82,
+      "train_seconds": 1864,
+      "train_minutes": 31.1,
+      "reward_series_len": 998,
+      "mean_reward_first": 66.48,
+      "mean_reward_max": 511.82
+    },
+    "sr": {
+      "grasps": 0,
+      "n": 10,
+      "successes": 0,
+      "sr_denominator": 10,
+      "sr_mean_reward": 434.64,
+      "episodes": [
+        {
+          "num": 1,
+          "reward": 413.29,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.274
+        },
+        {
+          "num": 2,
+          "reward": 387.09,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.395
+        },
+        {
+          "num": 3,
+          "reward": 510.04,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.451
+        },
+        {
+          "num": 4,
+          "reward": 440.78,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.373
+        },
+        {
+          "num": 5,
+          "reward": 447.53,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.425
+        },
+        {
+          "num": 6,
+          "reward": 450.71,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.309
+        },
+        {
+          "num": 7,
+          "reward": 425.43,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.414
+        },
+        {
+          "num": 8,
+          "reward": 426.3,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.436
+        },
+        {
+          "num": 9,
+          "reward": 427.41,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.422
+        },
+        {
+          "num": 10,
+          "reward": 417.79,
+          "grasp": "✘",
+          "success": "✘",
+          "dist": 0.382
+        }
+      ]
+    }
+  },
+  "num_envs_32": {
+    "train": {
+      "reward_overrides": {},
+      "learning_rate": "0.001",
+      "num_envs": 32,
+      "max_iters": 1001,
+      "mean_reward_final": 110.87,
+      "mean_ep_len_final": 150.0,
+      "iter_time_s": 1.21,
+      "reward_series_len": 4,
+      "mean_reward_first": 110.87,
+      "mean_reward_max": 110.87
+    }
+  },
+  "box_target_strong": {},
+  "qpos_strong": {},
+  "gripper_box_off": {}
+}
